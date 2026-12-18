@@ -16,7 +16,8 @@
 /* Final proportion adjustments */
 main{width:min(1190px,calc(100% - 44px))}
 @media(min-width:721px){.layout{grid-template-columns:215px minmax(0,1fr);gap:40px}}
-.paper h4 a,.paper h4 a:visited{color:var(--text)!important}
+.paper h4 a,.paper h4 a:visited{color:var(--text)}
+.paper h4 a:hover,.paper h4 a:focus-visible{color:#587d30}
 .paper-actions{gap:6px;margin-top:9px}
 .paper-actions a{gap:5px;padding:4px 9px;border-radius:7px;font-size:13.5px;line-height:1.35}
 .paper-actions a span{font-size:17px}.paper-actions a:first-child span{font-size:18px}
